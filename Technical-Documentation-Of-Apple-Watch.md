@@ -3,7 +3,7 @@
 Welcome to the official technical documentation for the Apple Watch. This guide provides insights into the hardware, software, and development environments available for the Apple Watch, along with usage, troubleshooting, and application development best practices.
 
 **Contents:**
-1. [Overview](#overview)
+1. [Overview](#Overview)
 2. [Apple Watch Models and Hardware](#apple-watch-models-and-hardware)
 3. [watchOS Overview](#watchos-overview)
 4. [Apple Watch Development](#apple-watch-development)
